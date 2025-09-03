@@ -1,6 +1,8 @@
-school_management/
-│── main.py
-│── student.py
-│── course.py
-│── school.py
-|__ student profile
+school_system/
+│── main.py        
+│── login.py       
+│── ui.py          
+│── school.py      
+│── grading.py     
+│── search.py      
+│── auth.py        
